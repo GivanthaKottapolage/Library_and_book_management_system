@@ -1,6 +1,6 @@
 # Library & Book Rental Management System
 
-A MERN stack web application that allows users to browse books, search and filter the catalog, manage rental carts, and rent books online with email confirmation.
+A MERN stack web application that allows users to browse books, search for books, manage rental carts, and rent books online with email confirmation.
 
 ## Technologies Used
 
@@ -18,7 +18,7 @@ A MERN stack web application that allows users to browse books, search and filte
 
 ```bash
 git clone https://github.com/GivanthaKottapolage/Library_and_book_management_system.git
-cd Library_&_Book_Rental_Management_System
+cd Library_and_book_management_system
 ```
 
 ### 2. Backend Setup
@@ -52,11 +52,4 @@ npm install
 npm run dev
 ```
 
-Open the local URL provided by Vite (usually `http://localhost:5173`).
-
-## Notes
-
-- MongoDB Atlas is required for database storage and transaction support.
-- The seed script creates 22 demo books with cover images stored in GridFS.
-- Ethereal Email is used for testing rental confirmation emails.
-- Do not upload your `.env` files or sensitive credentials to GitHub.
+Open the URL provided by Vite (usually `http://localhost:5173`).
